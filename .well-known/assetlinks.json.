@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.panchtatva.ptows",
+        "sha256_cert_fingerprints": ["18:E0:D1:B9:4F:BC:41:9C:F4:1E:8E:1F:9B:69:4F:E0:9A:43:80:EF:76:B3:22:2D:5E:92:7D:FB:AD:6E:69:F7"]
+      }
+    }]
